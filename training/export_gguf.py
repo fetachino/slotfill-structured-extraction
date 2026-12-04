@@ -50,7 +50,7 @@ def main() -> int:
     # --- 1. merge ---
     if not (merged_dir / "config.json").exists():
         print("merging adapter into base model ...")
-        model = AutoModelForCausalLM.from_pretrained(cfg["base_model"], dtype=torch.float32)
+        model = AutoModelForCausalLM.from_pretrained(cfg["base_model"], torch_dtype=torch.float32)
         model = PeftModel.from_pretrained(model, str(adapter_dir))
         model = model.merge_and_unload()
         merged_dir.mkdir(parents=True, exist_ok=True)

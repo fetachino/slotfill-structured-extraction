@@ -91,7 +91,7 @@ def main() -> int:
         tokenizer.pad_token = tokenizer.eos_token
     model = AutoModelForCausalLM.from_pretrained(
         cfg["base_model"],
-        dtype=torch.bfloat16 if cfg["training"]["bf16"] else torch.float32,
+        torch_dtype=torch.bfloat16 if cfg["training"]["bf16"] else torch.float32,
         attn_implementation="sdpa",
     )
 
@@ -107,31 +107,39 @@ def main() -> int:
 
     max_length = cfg["training"]["max_length"]
 
-    def tokenize(rows):
-        input_ids, labels, attention = [], [], []
-        for r in rows:
-            full = tokenizer.apply_chat_template(
-                r["messages"], tokenize=False, add_generation_prompt=False)
-            prompt = tokenizer.apply_chat_template(
-                r["messages"][:2], tokenize=False, add_generation_prompt=True)
-            full_ids = tokenizer(full, add_special_tokens=False,
-                                 truncation=True, max_length=max_length)["input_ids"]
-            prompt_ids = tokenizer(prompt, add_special_tokens=False)["input_ids"]
-            plen = min(len(prompt_ids), len(full_ids))
-            lab = [-100] * plen + list(full_ids[plen:])
-            input_ids.append(full_ids)
-            labels.append(lab)
-            attention.append([1] * len(full_ids))
-        return {"input_ids": input_ids, "labels": labels, "attention_mask": attention}
+    def tokenize(r):
+        full = tokenizer.apply_chat_template(
+            r["messages"], tokenize=False, add_generation_prompt=False)
+        prompt = tokenizer.apply_chat_template(
+            r["messages"][:2], tokenize=False, add_generation_prompt=True)
+        full_ids = tokenizer(full, add_special_tokens=False,
+                             truncation=True, max_length=max_length)["input_ids"]
+        prompt_ids = tokenizer(prompt, add_special_tokens=False)["input_ids"]
+        plen = min(len(prompt_ids), len(full_ids))
+        lab = [-100] * plen + list(full_ids[plen:])
+        return {
+            "input_ids": full_ids,
+            "labels": lab,
+            "attention_mask": [1] * len(full_ids),
+        }
 
-    train_ds = Dataset.from_list(train_rows).map(tokenize, batched=True,
+    train_ds = Dataset.from_list(train_rows).map(tokenize, batched=False,
                                                  remove_columns=["messages", "id"])
-    val_ds = Dataset.from_list(val_rows).map(tokenize, batched=True,
+    val_ds = Dataset.from_list(val_rows).map(tokenize, batched=False,
                                              remove_columns=["messages", "id"])
 
     out_adapter = Path(cfg["output"]["adapter_dir"])
     out_adapter.mkdir(parents=True, exist_ok=True)
     run_record_path = Path(cfg["output"]["run_record"])
+
+    # transformers 5.x removed warmup_ratio; convert the configured ratio to
+    # warmup steps against the total optimizer steps.
+    import math
+    steps_per_epoch = math.ceil(
+        len(train_ds) / (cfg["training"]["per_device_train_batch_size"] *
+                         cfg["training"]["gradient_accumulation_steps"]))
+    warmup_steps = int(steps_per_epoch * cfg["training"]["epochs"] *
+                       cfg["training"]["warmup_ratio"])
 
     targs = TrainingArguments(
         output_dir=str(out_adapter / "trainer"),
@@ -140,7 +148,7 @@ def main() -> int:
         num_train_epochs=cfg["training"]["epochs"],
         learning_rate=cfg["training"]["learning_rate"],
         lr_scheduler_type=cfg["training"]["lr_scheduler"],
-        warmup_ratio=cfg["training"]["warmup_ratio"],
+        warmup_steps=warmup_steps,
         per_device_train_batch_size=cfg["training"]["per_device_train_batch_size"],
         gradient_accumulation_steps=cfg["training"]["gradient_accumulation_steps"],
         bf16=cfg["training"]["bf16"],
@@ -152,6 +160,9 @@ def main() -> int:
         report_to=[],
         load_best_model_at_end=True,
         metric_for_best_model="eval_loss",
+        # Liger kernels require Triton, which is not available on Windows;
+        # use the standard PyTorch implementations.
+        use_liger_kernel=False,
     )
 
     history: list = []
