@@ -9,8 +9,8 @@
     "val": 26,
     "test": 52
   },
-  "uncertain_documents": 45,
+  "uncertain_documents": 38,
   "all_synthetic": true,
-  "documents_sha256": "36bb2af0fb83ea019174e26a55f891e02fe7de5d7cdd015fbe9d0b224a53c100",
+  "documents_sha256": "eb4235cf1fab2bd7dfe09a6801cdfff2b19b6dec3091d58608f3753a3407211c",
   "license_note": "All documents are synthetically generated; vendor names, tax IDs, addresses and amounts are invented. No personal or confidential invoice data is included."
 }

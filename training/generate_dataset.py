@@ -276,6 +276,11 @@ def render(variant, labels, items, symbol, style, date_style, has_tax, po, vendo
         lines.append(f"Amount due: {fmt_amount(labels['total'], symbol, style)}")
         if labels.get("payment_terms"): lines.append(f"Terms: {labels['payment_terms']}.")
         lines.append(f"Our VAT/EIN: {tax_id}")
+        lines += ["", "Regards,", f"Accounts Team, {vendor}"]
+    if style == "plain":
+        # Plain-style amounts carry no currency marker; state it once like a
+        # real invoice footer so every label is derivable from the document.
+        lines.append(f"All amounts in {currency}.")
     return "\n".join(lines) + "\n"
 
 
