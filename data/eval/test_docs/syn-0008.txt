@@ -1,0 +1,12 @@
+Summit Software Labs - Invoice INV-5582-8
+Date 07/21/2024
+Due 08/05/2024
+Ref WO-29552
+- Bearing assembly #100 x10 @ $174.16 = $1,741.60
+- Bearing assembly #101 x0.5 @ $144.05 = $72.03
+- Hydraulic fitting #102 x1 @ $75.18 = $75.18
+- Hydraulic fitting #103 x0.5 @ $197.99 = $99.00
+Subtotal $1,987.81
+Total due $2,087.20
+Terms Net 15
+Tax ID US-EIN-04-2741685

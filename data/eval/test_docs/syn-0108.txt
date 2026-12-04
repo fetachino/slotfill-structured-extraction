@@ -1,0 +1,17 @@
+Pinnacle Office Systems
+=======================
+INVOICE INV-4402-108
+Invoice Date: March 07, 2024
+Due Date: March 14, 2024
+Vendor Tax ID: US-EIN-04-2528134
+
+DESCRIPTION            QTY   UNIT PRICE     AMOUNT
+Industrial hose 10m #100     4          19.75          79.00
+Cable gland pack #101      3          47.98         143.94
+Bearing assembly #102      4         203.38         813.52
+Industrial hose 10m #103     1         105.26         105.26
+Hydraulic fitting #104     3           7.51          22.53
+Hydraulic fitting #105     5          70.86         354.30
+
+Total: 1640.03
+All amounts in USD.

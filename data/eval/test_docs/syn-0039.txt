@@ -1,0 +1,19 @@
+From: billing@acme.example.com
+Subject: Invoice INV-5041-39
+|
+Hello,
+Please find our invoice INV-5041-39 dated 2O24-10-03 for services and parts.
+Your PO reference: WO-97911.
+
+* Control valve 1/2in #100: 24 x $203.62 = $4,886.88
+* Diagnostic tool kit #101: 0.5 x $165.47 = $82.73
+* Hydraulic fitting #102: 1 x $208.84 = $208.84
+* Router bit 12mm #103: 12 x $244.50 = $2,934.00
+
+Subtotal: $8,112.45
+Tax: $507.03
+Amount due: $8,619.48
+Our VAT/EIN: US-EIN-04-2304567
+
+Regards,
+Accounts Team, Acme Industrial Supply

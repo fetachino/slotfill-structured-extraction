@@ -1,0 +1,20 @@
+From: billing@cobalt.example.com
+Subject: Invoice INV-4429-89
+
+Hello,
+Please find our invoice INV-4429-89 dated 29 September 2024 for services and parts.
+Payment is due by 29 September 2024.
+
+* Bearing assembly #100: 10 x $73.74 = $737.40
+* Diagnostic tool kit #101: 10 x $57.06 = $570.60
+* LED panel light 60cm #102: 2 x $72.50 = $145.00
+* Insulation tape roll #103: 12 x $97.97 = $1,175.64
+* Filter cartridge #104: 5 x $214.01 = $1,070.05
+* Pressure gauge 0-10bar #105: 24 x $55.79 = $1,338.96
+
+Tax: $314.85
+Amount due: $5,352.50
+Our VAT/EIN: US-EIN-04-2639721
+
+Regards,
+Accounts Team, Cobalt Machine Works

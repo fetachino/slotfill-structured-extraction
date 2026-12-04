@@ -1,0 +1,16 @@
+VENDOR: Pinnacle Office Systems
+TAX ID: US-EIN-04-2528134
+INVOICE #: INV-7119-99
+ISSUED: 2024-05-18
+DUE: 2024-06-17
+PO: PO-2024-90928
+----------------------------------------------------------------
+DESCRIPTION | QTY | UNIT | AMOUNT
+----------------------------------------------------------------
+Precision shaft 20mm #100 | 0.5 | GBP 25.09 | GBP 12.54
+Air compressor filter #101 | 12 | GBP 186.15 | GBP 2,233.80
+----------------------------------------------------------------
+SUBTOTAL GBP 2,246.34
+VAT GBP 179.71
+TOTAL GBP 2,426.05
+TERMS Net 30

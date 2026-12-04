@@ -1,0 +1,16 @@
+From: billing@thornfield.example.com
+Subject: Invoice INV-1666-248
+
+Hello,
+Please find our invoice INV-1666-248 dated 03/25/2024 for services and parts.
+Payment is due by 05/09/2024.
+
+* Safety gloves (pair) #100: 3 x EUR 188.08 = EUR 564.24
+* Control valve 1/2in #101: 10 x EUR 117.19 = EUR 1,171.90
+
+Amount due: EUR 1,875.03
+Terms: Net 60.
+Our VAT/EIN: GB-VAT-GB-812345678
+
+Regards,
+Accounts Team, Thornfield Electrical Ltd

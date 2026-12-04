@@ -1,0 +1,20 @@
+VENDOR: Horizon Analytics Inc
+TAX ID: US-EIN-04-2963847
+INVOICE #: INV-8935-149
+ISSUED: May 22, 2024
+DUE: July 21, 2024
+PO: PO-2024-72605
+----------------------------------------------------------------
+DESCRIPTION | QTY | UNIT | AMOUNT
+----------------------------------------------------------------
+Filter cartridge #100 | 12 | EUR 91.15 | EUR 1,093.80
+Diagnostic tool kit #101 | 1 | EUR 221.46 | EUR 221.46
+Terminal block strip #102 | 3 | EUR 130.35 | EUR 391.05
+Circuit breaker 32A #103 | 6 | EUR 127.17 | EUR 763.02
+Diagnostic tool kit #104 | 4 | EUR 214.85 | EUR 859.40
+Pressure gauge 0-10bar #105 | 3 | EUR 151.17 | EUR 453.51
+Terminal block strip #106 | 10 | EUR 238.21 | EUR 2,382.10
+----------------------------------------------------------------
+VAT EUR 493.15
+TOTAL EUR 6,657.49
+TERMS Net 60

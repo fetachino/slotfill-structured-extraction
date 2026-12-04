@@ -1,0 +1,19 @@
+VENDOR: Acme Industrial Supply
+TAX ID: US-EIN-04-2304567
+INVOICE #: INV-9689-249
+ISSUED: 05.05.2024
+DUE: 04.06.2024
+PO: PO-2024-31625
+----------------------------------------------------------------
+DESCRIPTION | QTY | UNIT | AMOUNT
+----------------------------------------------------------------
+Hex bolts M8 (box of 100) #100 | 3 | 213.02 | 639.06
+Steel conduit 2m #101 | 10 | 3.33 | 33.30
+Insulation tape roll #102 | 3 | 133.59 | 400.77
+Pressure gauge 0-10bar #103 | 6 | 113.98 | 683.88
+LED panel light 60cm #104 | 12 | 143.21 | 1718.52
+----------------------------------------------------------------
+VAT 278.04
+TOTAL 3753.57
+TERMS Net 15
+All amounts in USD.

@@ -1,0 +1,25 @@
+From: billing@bright.example.com
+Subject: Invoice INV-4733-128
+
+Hello,
+Please find our invoice INV-4733-128 dated 02 December 2024 for services and parts.
+Payment is due by 02 December 2024.
+Your PO reference: PO-2024-56844.
+
+* Precision shaft 20mm #100: 3 x 57.69 = 173.07
+* Pressure gauge 0-10bar #101: 12 x 122.32 = 1467.84
+* Hydraulic fitting #102: 2 x 178.47 = 356.94
+* Terminal block strip #103: 0.5 x 241.80 = 120.90
+* Filter cartridge #104: 4 x 34.94 = 139.76
+* Cable gland pack #105: 2 x 126.62 = 253.24
+* Diagnostic tool kit #106: 5 x 145.43 = 727.15
+
+Subtotal: 3238.90
+Tax: 0.00
+Amount due: 3238.90
+Terms: Net 15.
+Our VAT/EIN: GB-VAT-GB-923456789
+
+Regards,
+Accounts Team, Bright Water Services Ltd
+All amounts in EUR.

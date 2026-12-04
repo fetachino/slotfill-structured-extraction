@@ -1,0 +1,21 @@
+From: billing@thornfield.example.com
+Subject: Invoice INV-9814-88
+
+Hello,
+Please find our invoice INV-9814-88 dated 01/16/2024 for services and parts.
+Payment is due by 01/16/2024.
+
+* Bearing assembly #100: 10 x GBP 15.00 = GBP 150.00
+* Circuit breaker 32A #101: 3 x GBP 7.54 = GBP 22.62
+* Pressure gauge 0-10bar #102: 2 x GBP 156.55 = GBP 313.10
+* Pressure gauge 0-10bar #103: 3 x GBP 179.08 = GBP 537.24
+* Air compressor filter #104: 4 x GBP 57.88 = GBP 231.52
+* Insulation tape roll #105: 6 x GBP 116.37 = GBP 698.22
+* Steel bracket set #106: 4 x GBP 202.20 = GBP 808.80
+
+Subtotal: GBP 2,761.50
+Amount due: GBP 2,982.42
+Our VAT/EIN: GB-VAT-GB-812345678
+
+Regards,
+Accounts Team, Thornfield Electrical Ltd

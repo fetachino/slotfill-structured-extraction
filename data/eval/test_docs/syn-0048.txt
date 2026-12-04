@@ -1,0 +1,12 @@
+VENDOR: Thornfield Electrical Ltd
+TAX ID: GB-VAT-GB-812345678
+INVOICE #: INV-5868-48
+ISSUED: 18.06.2024
+----------------------------------------------------------------
+DESCRIPTION | QTY | UNIT | AMOUNT
+----------------------------------------------------------------
+Terminal block strip #100 | 2 | EUR 63.01 | EUR 126.02
+Diagnostic tool kit #101 | 1 | EUR 95.60 | EUR 95.60
+----------------------------------------------------------------
+SUBTOTAL EUR 221.62
+TOTAL EUR 239.35

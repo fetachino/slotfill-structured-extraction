@@ -1,0 +1,11 @@
+Meridian Tools Ltd - Invoice INV-3350-139
+Date 10.05.2024
+Due 09.07.2024
+- Filter cartridge #100 x6 @ 176.95 = 1061.70
+- Circuit breaker 32A #101 x1 @ 166.08 = 166.08
+- Industrial hose 10m #102 x12 @ 211.31 = 2535.72
+Subtotal 3763.50
+Tax 188.18
+Total due 3951.68
+Tax ID GB-VAT-GB-789456123
+All amounts in GBP.

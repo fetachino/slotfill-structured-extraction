@@ -1,0 +1,16 @@
+Meridian Tools Ltd
+==================
+INVOICE INV-9626-229
+Invoice Date: 2024-06-03
+Due Date: 2024-07-18
+Vendor Tax ID: GB-VAT-GB-789456123
+PO Number: SO-29562
+
+DESCRIPTION            QTY   UNIT PRICE     AMOUNT
+Industrial hose 10m #100     5         $59.65        $298.25
+Steel bracket set #101    10        $157.61      $1,576.10
+
+Subtotal: $1,874.35
+Tax: $149.95
+Total: $2,024.30
+Payment Terms: Net 45

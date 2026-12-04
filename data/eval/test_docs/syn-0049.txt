@@ -1,0 +1,17 @@
+Atlas Packaging Corp
+====================
+INVOICE INV-5319-49
+Invoice Date: 2024-01-09
+Vendor Tax ID: US-EIN-04-3074918
+PO Number: WO-26040
+
+DESCRIPTION            QTY   UNIT PRICE     AMOUNT
+Bearing assembly #100     12      GBP 41.85     GBP 502.20
+Filter cartridge #101     12      GBP 91.09   GBP 1,093.08
+Gear motor 250W #102       1     GBP 190.44     GBP 190.44
+Control valve 1/2in #103     6       GBP 7.47      GBP 44.82
+Hex bolts M8 (box of 100) #104     4     GBP 218.03     GBP 872.12
+Industrial hose 10m #105    12     GBP 228.96   GBP 2,747.52
+
+Tax: GBP 436.01
+Total: GBP 5,886.19

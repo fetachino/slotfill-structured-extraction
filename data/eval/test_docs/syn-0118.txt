@@ -1,0 +1,20 @@
+VENDOR: Northwind Components
+TAX ID: US-EIN-04-2109845
+INVOICE #: INV-6721-118
+ISSUED: 2024-12-05
+DUE: 2025-01-04
+PO: PO-2024-60614
+----------------------------------------------------------------
+DESCRIPTION | QTY | UNIT | AMOUNT
+----------------------------------------------------------------
+Safety gloves (pair) #100 | 1 | $109.95 | $109.95
+Hydraulic fitting #101 | 1 | $101.26 | $101.26
+Insulation tape roll #102 | 6 | $60.55 | $363.30
+Steel bracket set #103 | 24 | $97.55 | $2,341.20
+Hex bolts M8 (box of 100) #104 | 5 | $226.84 | $1,134.20
+Filter cartridge #105 | 3 | $192.34 | $577.02
+Industrial hose 10m #106 | 4 | $73.77 | $295.08
+----------------------------------------------------------------
+SUBTOTAL $4,922.01
+TOTAL $5,229.64
+TERMS Net 10

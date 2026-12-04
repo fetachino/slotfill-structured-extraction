@@ -1,0 +1,130 @@
+{
+  "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "config": {
+    "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "dataset_dir": "data/sft/v1",
+    "train_split": "train",
+    "val_split": "val",
+    "lora": {
+      "r": 16,
+      "alpha": 32,
+      "dropout": 0.05,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ]
+    },
+    "training": {
+      "seed": 20260207,
+      "epochs": 4,
+      "learning_rate": 0.0002,
+      "lr_scheduler": "cosine",
+      "warmup_ratio": 0.05,
+      "per_device_train_batch_size": 4,
+      "gradient_accumulation_steps": 4,
+      "bf16": true,
+      "optim": "adamw_torch",
+      "logging_steps": 5,
+      "save_strategy": "epoch",
+      "eval_strategy": "epoch",
+      "max_length": 2048
+    },
+    "output": {
+      "adapter_dir": "models/lora-qwen05b-invoice-v1",
+      "merged_dir": "models/merged-qwen05b-invoice-v1",
+      "gguf_dir": "models/gguf",
+      "run_record": "models/lora-qwen05b-invoice-v1/training_run.json"
+    },
+    "hardware_note": "Measured on a single NVIDIA GeForce RTX 4080 (16 GB). A 0.5B-parameter base model with LoRA (rank 16) fits comfortably in bf16; no quantized training (QLoRA) is needed at this scale, so the run uses plain bf16 LoRA.\n"
+  },
+  "config_hash": "3512cf18d1072fb1",
+  "seed": 20260207,
+  "method": "LoRA (peft)",
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "train_rows": 182,
+  "val_rows": 26,
+  "epochs": 4,
+  "final_train_loss": 0.01094601839907806,
+  "loss_curve": [
+    {
+      "step": 5,
+      "loss": 0.0515,
+      "learning_rate": 0.00019888308262251285
+    },
+    {
+      "step": 10,
+      "loss": 0.0172,
+      "learning_rate": 0.00018660254037844388
+    },
+    {
+      "step": 12,
+      "eval_loss": 0.006441995035856962
+    },
+    {
+      "step": 15,
+      "loss": 0.0112,
+      "learning_rate": 0.00016234898018587337
+    },
+    {
+      "step": 20,
+      "loss": 0.0064,
+      "learning_rate": 0.00012947551744109043
+    },
+    {
+      "step": 24,
+      "eval_loss": 0.0013442345662042499
+    },
+    {
+      "step": 25,
+      "loss": 0.0039,
+      "learning_rate": 9.252699064135758e-05
+    },
+    {
+      "step": 30,
+      "loss": 0.0036,
+      "learning_rate": 5.6611626088244194e-05
+    },
+    {
+      "step": 35,
+      "loss": 0.0009,
+      "learning_rate": 2.66948128170174e-05
+    },
+    {
+      "step": 36,
+      "eval_loss": 0.0010698954574763775
+    },
+    {
+      "step": 40,
+      "loss": 0.0012,
+      "learning_rate": 6.9126251355795864e-06
+    },
+    {
+      "step": 44,
+      "eval_loss": 0.0010311953956261277
+    }
+  ],
+  "completed": true,
+  "framework_versions": {
+    "torch": "2.14.1+cu126",
+    "transformers": "4.51.3",
+    "peft": "0.22.0"
+  }
+}

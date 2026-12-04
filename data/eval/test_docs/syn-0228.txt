@@ -1,0 +1,17 @@
+Thornfield Electrical Ltd - Invoice INV-9883-228
+Date 2024-05-17
+Due 2024-07-16
+- Industrial hose 10m #100 x6 @ 89.17 = 535.02
+- Hex bolts M8 (box of 100) #101 x12 @ 234.25 = 2811.00
+- Steel bracket set #102 x3 @ 173.93 = 521.79
+- Steel conduit 2m #103 x5 @ 50.57 = 252.85
+- Precision shaft 20mm #104 x2 @ 111.50 = 223.00
+- Insulation tape roll #105 x6 @ 224.89 = 1349.34
+- Hydraulic fitting #106 x10 @ 137.23 = 1372.30
+- Precision shaft 20mm #107 x5 @ 25.01 = 125.05
+Subtotal 7190.35
+Tax 449.40
+Total due 7639.75
+Terms Net 15
+Tax ID GB-VAT-GB-812345678
+All amounts in EUR.

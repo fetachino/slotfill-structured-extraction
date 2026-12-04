@@ -1,0 +1,16 @@
+Horizon Analytics Inc
+=====================
+INVOICE INV-7459-69
+Invoice Date: 12 November 2024
+Vendor Tax ID: US-EIN-04-2963847
+
+DESCRIPTION            QTY   UNIT PRICE     AMOUNT
+Safety gloves (pair) #100     5         174.84         874.20
+Safety gloves (pair) #101     3          57.33         171.99
+Circuit breaker 32A #102     4          99.76         399.04
+Bearing assembly #103     24         175.59        4214.16
+
+Tax: 282.97
+Total: 5942.36
+Payment Terms: Net 15
+All amounts in EUR.

@@ -1,0 +1,18 @@
+Meridian Tools Ltd
+==================
+INVOICE INV-3594-138
+Invoice Date: 08/25/2024
+Due Date: 10/24/2024
+Vendor Tax ID: GB-VAT-GB-789456123
+PO Number: SO-95151
+
+DESCRIPTION            QTY   UNIT PRICE     AMOUNT
+Bearing assembly #100      1         179.93         179.93
+Diagnostic tool kit #101    12          58.68         704.16
+Bearing assembly #102     12          78.14         937.68
+Pressure gauge 0-10bar #103    12         132.23        1586.76
+Terminal block strip #104    10          49.95         499.50
+
+Subtotal: 3908.03
+Total: 3908.03
+All amounts in EUR.

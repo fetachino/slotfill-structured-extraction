@@ -1,0 +1,237 @@
+{
+  "abstention": {
+    "f1": 0.5000000000000001,
+    "fn": 1,
+    "fp": 7,
+    "precision": 0.36363636363636365,
+    "recall": 0.8,
+    "tn": 40,
+    "tp": 4
+  },
+  "aggregate": {
+    "abstention_rate": 0.057692307692307696,
+    "docs_per_minute": 7.514378474195817,
+    "latency_p50_ms": 8028,
+    "latency_p95_ms": 13453,
+    "line_item_count": {
+      "exact": 0.9807692307692307,
+      "f1": 0.9807692307692307,
+      "precision": 0.9807692307692307,
+      "recall": 0.9807692307692307
+    },
+    "mean_confidence": 0.9099999999999994,
+    "schema_validity_rate": 0.9423076923076923
+  },
+  "comparison": {
+    "adapted": {
+      "abstention_rate": 0.057692307692307696,
+      "docs_per_minute": 7.514378474195817,
+      "latency_p50_ms": 8028,
+      "latency_p95_ms": 13453,
+      "line_item_count": {
+        "exact": 0.9807692307692307,
+        "f1": 0.9807692307692307,
+        "precision": 0.9807692307692307,
+        "recall": 0.9807692307692307
+      },
+      "mean_confidence": 0.9099999999999994,
+      "schema_validity_rate": 0.9423076923076923
+    },
+    "baseline": {
+      "abstention_rate": 0.4423076923076923,
+      "docs_per_minute": 16.662038322688144,
+      "latency_p50_ms": 3571,
+      "latency_p95_ms": 4458,
+      "line_item_count": {
+        "exact": 0.0,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "mean_confidence": 0.5292307692307693,
+      "schema_validity_rate": 0.5576923076923077
+    },
+    "delta": {
+      "latency_p50_ms": 4457,
+      "line_item_count_exact": 0.9807692307692307,
+      "mean_confidence": 0.3807692307692301,
+      "schema_validity_rate": 0.3846153846153846
+    }
+  },
+  "counts": {
+    "labels": 260,
+    "predictions": 52
+  },
+  "per_field": {
+    "currency": {
+      "exact": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "due_date": {
+      "exact": 0.8648648648648649,
+      "f1": 0.9014084507042254,
+      "precision": 0.9411764705882353,
+      "recall": 0.8648648648648649
+    },
+    "invoice_id": {
+      "exact": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "issue_date": {
+      "exact": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "line_item_count": {
+      "exact": 0.9807692307692307,
+      "f1": 0.9807692307692307
+    },
+    "micro": {
+      "exact": 0.9830508474576272,
+      "f1": 0.9872340425531915,
+      "precision": 0.9914529914529915,
+      "recall": 0.9830508474576272
+    },
+    "payment_terms": {
+      "exact": 0.9642857142857143,
+      "f1": 0.9818181818181818,
+      "precision": 1.0,
+      "recall": 0.9642857142857143
+    },
+    "po_number": {
+      "exact": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "subtotal": {
+      "exact": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "tax": {
+      "exact": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "total": {
+      "exact": 0.96,
+      "f1": 0.96,
+      "precision": 0.96,
+      "recall": 0.96
+    },
+    "vendor_name": {
+      "exact": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "vendor_tax_id": {
+      "exact": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  },
+  "synthetic_only": {
+    "aggregate": {
+      "abstention_rate": 0.057692307692307696,
+      "docs_per_minute": 7.514378474195817,
+      "latency_p50_ms": 8028,
+      "latency_p95_ms": 13453,
+      "line_item_count": {
+        "exact": 0.9807692307692307,
+        "f1": 0.9807692307692307,
+        "precision": 0.9807692307692307,
+        "recall": 0.9807692307692307
+      },
+      "mean_confidence": 0.9099999999999994,
+      "schema_validity_rate": 0.9423076923076923
+    },
+    "per_field": {
+      "currency": {
+        "exact": 1.0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "due_date": {
+        "exact": 0.8648648648648649,
+        "f1": 0.9014084507042254,
+        "precision": 0.9411764705882353,
+        "recall": 0.8648648648648649
+      },
+      "invoice_id": {
+        "exact": 1.0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "issue_date": {
+        "exact": 1.0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "line_item_count": {
+        "exact": 0.9807692307692307,
+        "f1": 0.9807692307692307
+      },
+      "micro": {
+        "exact": 0.9830508474576272,
+        "f1": 0.9872340425531915,
+        "precision": 0.9914529914529915,
+        "recall": 0.9830508474576272
+      },
+      "payment_terms": {
+        "exact": 0.9642857142857143,
+        "f1": 0.9818181818181818,
+        "precision": 1.0,
+        "recall": 0.9642857142857143
+      },
+      "po_number": {
+        "exact": 1.0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "subtotal": {
+        "exact": 1.0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "tax": {
+        "exact": 1.0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "total": {
+        "exact": 0.96,
+        "f1": 0.96,
+        "precision": 0.96,
+        "recall": 0.96
+      },
+      "vendor_name": {
+        "exact": 1.0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "vendor_tax_id": {
+        "exact": 1.0,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+Acme Industrial Supply - Invoice INV-5324-98
+Date 07/31/2024
+Due 08/30/2024
+Ref SO-24378
+- Precision shaft 20mm #100 x6 @ 41.98 = 2S1.88
+- Control valve 1/2in #101 x4 @ 178.06 = 712.24
+- Cable gland pack #102 x6 @ 113.73 = 682.38
+- Gear motor 250W #103 x10 @ 104.94 = 1049.40
+Subtotal 2695.90
+Total due 2911.57
+Terms Net 10
+Tax ID US-EIN-04-2304567
+All amounts in EUR.

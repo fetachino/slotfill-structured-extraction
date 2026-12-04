@@ -1,0 +1,15 @@
+Bright Water Services Ltd - Invoice INV-1653-19
+Date 25 May 2024
+Ref PO-2024-47333
+- Control valve 1/2in #100 x10 @ $15.37 = $153.70
+- Circuit breaker 32A #101 x2 @ $28.64 = $57.28
+- Cable gland pack #102 x1 @ $150.92 = $150.92
+- Steel bracket set #103 x12 @ $107.41 = $1,288.92
+- Hex bolts M8 (box of 100) #104 x12 @ $115.48 = $1,385.76
+- Hex bolts M8 (box of 100) #105 x24 @ $80.60 = $1,934.40
+- Cable gland pack #106 x12 @ $199.74 = $2,396.88
+- Diagnostic tool kit #107 x12 @ $191.17 = $2,294.04
+Subtotal $9,661.90
+Tax $0.00
+Total due $9,661.90
+Tax ID GB-VAT-GB-923456789

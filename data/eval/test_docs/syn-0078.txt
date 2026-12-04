@@ -1,0 +1,22 @@
+VENDOR: Atlas Packaging Corp
+TAX ID: US-EIN-04-3074918
+INVOICE #: INV-5962-78
+ISSUED: May 18, 2024
+DUE: May 18, 2024
+PO: WO-56212
+----------------------------------------------------------------
+DESCRIPTION | QTY | UNIT | AMOUNT
+----------------------------------------------------------------
+Filter cartridge #100 | 3 | 18.86 | 56.58
+Diagnostic tool kit #101 | 5 | 11.61 | 58.05
+Gear motor 250W #102 | 6 | 186.29 | 1117.74
+Industrial hose 10m #103 | 4 | 16.03 | 64.12
+Safety gloves (pair) #104 | 3 | 224.87 | 674.61
+Terminal block strip #105 | 10 | 231.39 | 2313.90
+Hex bolts M8 (box of 100) #106 | 24 | 228.01 | 5472.24
+Gear motor 250W #107 | 6 | 63.06 | 378.36
+----------------------------------------------------------------
+SUBTOTAL 10135.60
+VAT 810.85
+TOTAL 10946.45
+All amounts in USD.

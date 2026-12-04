@@ -1,0 +1,10 @@
+Horizon Analytics Inc - Invoice INV-3285-189
+Date August 01, 2024
+- Terminal block strip #100 x4 @ 120.95 = 483.80
+- LED panel light 60cm #101 x10 @ 69.84 = 698.40
+- LED panel light 60cm #102 x5 @ 93.58 = 467.90
+Tax 330.02
+Total due 1980.12
+Terms Net 30
+Tax ID US-EIN-04-2963847
+All amounts in GBP.

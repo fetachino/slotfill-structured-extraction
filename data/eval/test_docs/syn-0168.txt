@@ -1,0 +1,8 @@
+Thornfield Electrical Ltd - Invoice INV-8241-168
+Date June 04, 2024
+Due August 03, 2024
+Ref WO-89304
+- Circuit breaker 32A #100 x5 @ GBP 162.49 = GBP 812.45
+Subtotal GBP 812.45
+Total due GBP 974.94
+Tax ID GB-VAT-GB-812345678

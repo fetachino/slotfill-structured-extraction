@@ -1,0 +1,20 @@
+From: billing@cobalt.example.com
+Subject: Invoice INV-7499-238
+
+Hello,
+Please find our invoice INV-7499-238 dated 11/29/2024 for services and parts.
+Payment is due by 01/28/2025.
+Your PO reference: WO-87744.
+
+* Industrial hose 10m #100: 5 x GBP 32.39 = GBP 161.95
+* Diagnostic tool kit #101: 2 x GBP 238.80 = GBP 477.60
+* Safety gloves (pair) #102: 24 x GBP 66.16 = GBP 1,587.84
+* Safety gloves (pair) #103: 0.5 x GBP 65.84 = GBP 32.92
+* Terminal block strip #104: 0.5 x GBP 54.83 = GBP 27.41
+
+Amount due: GBP 2,470.74
+Terms: Net 15.
+Our VAT/EIN: US-EIN-04-2639721
+
+Regards,
+Accounts Team, Cobalt Machine Works

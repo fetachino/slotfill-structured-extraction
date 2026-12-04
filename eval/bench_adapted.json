@@ -1,0 +1,7 @@
+{
+  "docs": 20,
+  "latency_mean_ms": 9383,
+  "latency_p50_ms": 9030,
+  "latency_p95_ms": 17823,
+  "throughput_docs_per_minute": 6.3943388786461055
+}

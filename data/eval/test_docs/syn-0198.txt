@@ -1,0 +1,18 @@
+Delta Fabrication Group
+=======================
+INVOICE INV-8151-198
+Invoice Date: January 02, 2024
+Due Date: January 17, 2024
+Vendor Tax ID: US-EIN-04-2237188
+
+DESCRIPTION            QTY   UNIT PRICE     AMOUNT
+Filter cartridge #100     12     GBP 241.60   GBP 2,899.20
+Diagnostic tool kit #101     5     GBP 137.04     GBP 685.20
+Hex bolts M8 (box of 100) #102   0.5      GBP 83.57      GBP 41.78
+Pressure gauge 0-10bar #103     4      GBP 31.39     GBP 125.56
+LED panel light 60cm #104     2     GBP 244.01     GBP 488.02
+Safety gloves (pair) #105     2     GBP 160.43     GBP 320.86
+
+Tax: GBP 364.85
+Total: GBP 4,925.47
+Payment Terms: Due on receipt

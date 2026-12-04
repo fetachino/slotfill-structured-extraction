@@ -1,0 +1,16 @@
+From: billing@atlas.example.com
+Subject: Invoice INV-3967-208
+
+Hello,
+Please find our invoice INV-3967-208 dated 07/22/2024 for services and parts.
+Payment is due by 09/20/2024.
+
+* Steel conduit 2m #100: 5 x $56.37 = $281.85
+
+Subtotal: $281.85
+Tax: $22.55
+Amount due: $304.40
+Our VAT/EIN: US-EIN-04-3074918
+
+Regards,
+Accounts Team, Atlas Packaging Corp

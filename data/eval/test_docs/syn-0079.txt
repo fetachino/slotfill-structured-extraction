@@ -1,0 +1,14 @@
+VENDOR: Granite Logistics LLC
+TAX ID: US-EIN-04-2857196
+INVOICE #: INV-2825-79
+ISSUED: 26 January 2024
+DUE: 11 March 2024
+PO: WO-32348
+----------------------------------------------------------------
+DESCRIPTION | QTY | UNIT | AMOUNT
+----------------------------------------------------------------
+Steel bracket set #100 | 10 | EUR 217.62 | EUR 2,176.20
+----------------------------------------------------------------
+SUBTOTAL EUR 2,176.20
+VAT EUR 174.10
+TOTAL EUR 2,350.30

@@ -1,0 +1,11 @@
+Horizon Analytics Inc - Invoice INV-4746-68
+Date 2024-06-13
+Due 2024-07-28
+Ref WO-59279
+- Steel conduit 2m #100 x10 @ 154.49 = 1544.90
+- Air compressor filter #101 x10 @ 196.52 = 1965.20
+- Safety gloves (pair) #102 x12 @ 172.86 = 2074.32
+Tax 1116.88
+Total due 6701.30
+Tax ID US-EIN-04-2963847
+All amounts in GBP.

@@ -1,0 +1,19 @@
+Granite Logistics LLC
+=====================
+INVOICE INV-1859-9
+Invoice Date: 07/19/2024
+Due Date: 09/17/2024
+Vendor Tax ID: US-EIN-04-2857196
+PO Number: WO-51791
+
+DESCRIPTION            QTY   UNIT PRICE     AMOUNT
+Industrial hose 10m #100     1     GBP 122.08     GBP 122.08
+Bearing assembly #101      3      GBP 41.63     GBP 124.89
+LED panel light 60cm #102     4     GBP 104.31     GBP 417.24
+Circuit breaker 32A #103    10     GBP 141.37   GBP 1,413.70
+Router bit 12mm #104       2     GBP 221.54     GBP 443.08
+
+Subtotal: GBP 2,520.99
+Tax: GBP 201.68
+Total: GBP 2,722.67
+Payment Terms: Net 60

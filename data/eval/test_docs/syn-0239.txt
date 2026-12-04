@@ -1,0 +1,15 @@
+Delta Fabrication Group
+=======================
+INVOICE INV-1578-239
+Invoice Date: 08.02.2024
+Vendor Tax ID: US-EIN-04-2237188
+
+DESCRIPTION            QTY   UNIT PRICE     AMOUNT
+Gear motor 250W #100       5         135.48         677.40
+Steel conduit 2m #101    0.5          74.77          37.38
+Safety gloves (pair) #102    10          29.14         291.40
+
+Subtotal: 1006.18
+Tax: 50.31
+Total: 1056.49
+All amounts in GBP.

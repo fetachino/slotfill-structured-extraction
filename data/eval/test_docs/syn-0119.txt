@@ -1,0 +1,18 @@
+Thornfield Electrical Ltd
+=========================
+INVOICE INV-5137-119
+Invoice Date: 2024-05-26
+Vendor Tax ID: GB-VAT-GB-812345678
+PO Number: SO-90169
+|
+DESCRIPTION            QTY   UNIT PRICE     AMOUNT
+Bearing assembly #100      2        $150.46        $300.92
+Gear motor 250W #101     0.5         $59.64         $29.82
+Gear motor 250W #102      10        $218.22      $2,182.20
+Precision shaft 20mm #103     3         $67.54        $202.62
+Precision shaft 20mm #104    10        $119.83      $1,198.30
+Air compressor filter #105   0.5        $204.34        $102.17
+
+Subtotal: $4,016.03
+Total: $4,819.24
+Payment Terms: Net 3O

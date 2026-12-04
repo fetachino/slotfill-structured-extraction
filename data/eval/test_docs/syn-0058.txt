@@ -1,0 +1,21 @@
+Summit Software Labs
+====================
+INVOICE INV-4722-58
+Invoice Date: 11/12/2024
+Due Date: 12/27/2024
+Vendor Tax ID: US-EIN-04-2741685
+PO Number: WO-75698
+
+DESCRIPTION            QTY   UNIT PRICE     AMOUNT
+Router bit 12mm #100       1      EUR 25.42      EUR 25.42
+Pressure gauge 0-10bar #101     3      EUR 14.44      EUR 43.32
+Terminal block strip #102    10     EUR 196.19   EUR 1,961.90
+Bearing assembly #103      2      EUR 50.79     EUR 101.58
+Terminal block strip #104     5      EUR 21.04     EUR 105.20
+Router bit 12mm #105       2      EUR 78.09     EUR 156.18
+Circuit breaker 32A #106    24     EUR 229.66   EUR 5,511.84
+LED panel light 60cm #107     4     EUR 133.82     EUR 535.28
+
+Tax: EUR 0.00
+Total: EUR 8,440.72
+Payment Terms: Net 15

@@ -1,0 +1,16 @@
+From: billing@acme.example.com
+Subject: Invoice INV-2351-169
+|
+Hello,
+Please find our invoice INV-2351-169 dated 05/24/2024 for services and parts.
+Payment is due by 07/08/2024.
+Your PO reference: SO-42974.
+
+* Pressure gauge 0-10bar #100: 24 x EUR 69.89 = EUR 1,677.36
+
+Tax: EUR 104.83
+Amount due: EUR l,7B2.19
+Our VAT/EIN: US-EIN-04-2304567
+
+Regards,
+Accounts Team, Acme Industrial Supply

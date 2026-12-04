@@ -1,0 +1,12 @@
+Bright Water Services Ltd - Invoice INV-9012-18
+Date 07.11.2024
+Due 06.01.2025
+- Industrial hose 10m #100 x0.5 @ GBP 43.98 = GBP 21.99
+- Filter cartridge #101 x5 @ GBP 205.73 = GBP 1,028.65
+- Filter cartridge #102 x2 @ GBP 65.51 = GBP 131.02
+- Control valve 1/2in #103 x1 @ GBP 10.00 = GBP 10.00
+Subtotal GBP 1,191.66
+Tax GBP 95.33
+Total due GBP 1,286.99
+Terms Net 60
+Tax ID GB-VAT-GB-923456789

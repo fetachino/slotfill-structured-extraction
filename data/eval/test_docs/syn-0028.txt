@@ -1,0 +1,18 @@
+Summit Software Labs
+====================
+INVOICE INV-2330-28
+Invoice Date: 29.10.2024
+Vendor Tax ID: US-EIN-04-2741685
+
+DESCRIPTION            QTY   UNIT PRICE     AMOUNT
+Industrial hose 10m #100     4        $159.35        $637.40
+Diagnostic tool kit #101     1        $147.73        $147.73
+Hex bolts M8 (box of 100) #102     6         $74.36        $446.16
+Precision shaft 20mm #103     6        $205.55      $1,233.30
+Cable gland pack #104      3         $21.78         $65.34
+Cable gland pack #105    0.5        $228.20        $114.10
+Filter cartridge #106      4         $84.82        $339.28
+
+Subtotal: $2,983.31
+Tax: $238.66
+Total: $3,22l.97

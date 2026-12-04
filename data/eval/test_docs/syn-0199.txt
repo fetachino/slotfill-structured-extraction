@@ -1,0 +1,22 @@
+Delta Fabrication Group
+=======================
+INVOICE INV-1415-199
+Invoice Date: 05 December 2024
+Vendor Tax ID: US-EIN-04-2237188
+PO Number: WO-89937
+
+DESCRIPTION            QTY   UNIT PRICE     AMOUNT
+Precision shaft 20mm #100     5         186.88         934.40
+Diagnostic tool kit #101     3         194.88         584.64
+Air compressor filter #102    12          49.82         597.84
+Bearing assembly #103      6          15.86          95.16
+Safety gloves (pair) #104     1          86.39          86.39
+Diagnostic tool kit #105     2         176.77         353.54
+Gear motor 250W #106       5         166.76         833.80
+Filter cartridge #107      2         120.03         240.06
+
+Subtotal: 3725.83
+Tax: 232.86
+Total: 3958.69
+Payment Terms: Net 15
+All amounts in USD.

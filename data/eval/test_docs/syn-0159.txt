@@ -1,0 +1,20 @@
+Cobalt Machine Works
+====================
+INVOICE INV-7185-159
+Invoice Date: October 16, 2024
+Vendor Tax ID: US-EIN-04-2639721
+PO Number: WO-35018
+
+DESCRIPTION            QTY   UNIT PRICE     AMOUNT
+Control valve 1/2in #100    12         157.67        1892.04
+Control valve 1/2in #101     6         111.59         669.54
+Diagnostic tool kit #102    12          64.80         777.60
+Terminal block strip #103     5         127.61         638.05
+Gear motor 250W #104      24          50.15        1203.60
+Hydraulic fitting #105     3         231.89         695.67
+Pressure gauge 0-10bar #106     1         249.53         249.53
+
+Subtotal: 6126.03
+Tax: 382.88
+Total: 6508.91
+All amounts in USD.

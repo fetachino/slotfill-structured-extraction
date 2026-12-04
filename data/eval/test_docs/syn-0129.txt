@@ -1,0 +1,18 @@
+VENDOR: Delta Fabrication Group
+TAX ID: US-EIN-04-2237188
+INVOICE #: INV-1587-129
+ISSUED: 04/05/2024
+DUE: 04/12/2024
+----------------------------------------------------------------
+DESCRIPTION | QTY | UNIT | AMOUNT
+----------------------------------------------------------------
+Control valve 1/2in #100 | 5 | EUR 127.20 | EUR 636.00
+Precision shaft 20mm #101 | 10 | EUR 150.06 | EUR 1,500.60
+Bearing assembly #102 | 12 | EUR 141.31 | EUR 1,695.72
+Pressure gauge 0-10bar #103 | 10 | EUR 41.98 | EUR 419.80
+Filter cartridge #104 | 24 | EUR 215.84 | EUR 5,180.16
+LED panel light 60cm #105 | 10 | EUR 194.60 | EUR 1,946.00
+Diagnostic tool kit #106 | 0.5 | EUR 35.00 | EUR 17.50
+----------------------------------------------------------------
+VAT EUR 911.66
+TERMS Due on receipt

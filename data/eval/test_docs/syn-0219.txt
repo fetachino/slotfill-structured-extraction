@@ -1,0 +1,17 @@
+Acme Industrial Supply
+======================
+INVOICE INV-3389-219
+Invoice Date: 09/29/2024
+Due Date: 10/14/2024
+Vendor Tax ID: US-EIN-04-2304567
+
+DESCRIPTION            QTY   UNIT PRICE     AMOUNT
+Safety gloves (pair) #100    24     GBP 163.86   GBP 3,932.64
+Hydraulic fitting #101     6     GBP 180.93   GBP 1,085.58
+Insulation tape roll #102     3     GBP 176.17     GBP 528.51
+Precision shaft 20mm #103     1     GBP 235.77     GBP 235.77
+Pressure gauge 0-10bar #104     4     GBP 229.56     GBP 918.24
+Pressure gauge 0-10bar #105    24      GBP 28.08     GBP 673.92
+
+Tax: GBP 0.00
+Total: GBP 7,374.66

@@ -1,0 +1,13 @@
+Acme Industrial Supply - Invoice INV-2634-218
+Date 2024-01-23
+Due 2024-01-23
+- Steel conduit 2m #100 x12 @ $218.77 = $2,625.24
+- LED panel light 60cm #101 x4 @ $124.47 = $497.88
+- LED panel light 60cm #102 x4 @ $114.28 = $457.12
+- Industrial hose 10m #103 x3 @ $178.03 = $534.09
+- Circuit breaker 32A #104 x10 @ $227.44 = $2,274.40
+- Bearing assembly #105 x24 @ $224.16 = $5,379.84
+- Control valve 1/2in #106 x0.5 @ $185.56 = $92.78
+Total due $14,233.62
+Terms Net 45
+Tax ID US-EIN-04-2304567

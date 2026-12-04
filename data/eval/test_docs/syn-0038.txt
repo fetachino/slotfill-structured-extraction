@@ -1,0 +1,16 @@
+Vertex Materials Co
+===================
+INVOICE INV-7925-38
+Invoice Date: 16.11.2024
+Due Date: 01.12.2024
+Vendor Tax ID: US-EIN-04-2412765
+PO Number: SO-62545
+
+DESCRIPTION            QTY   UNIT PRICE     AMOUNT
+Bearing assembly #100      2     GBP 101.44     GBP 2O2.88
+Safety gloves (pair) #101     4      GBP 49.31     GBP 197.24
+
+Subtotal: GBP 400.12
+Tax: GBP 0.00
+Total: GBP 400.12
+Payment Terms: Due on receipt

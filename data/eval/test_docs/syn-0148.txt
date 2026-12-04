@@ -1,0 +1,19 @@
+From: billing@thornfield.example.com
+Subject: Invoice INV-6903-148
+
+Hello,
+Please find our invoice INV-6903-148 dated 2024-10-16 for services and parts.
+
+* Circuit breaker 32A #100: 24 x 144.20 = 3460.80
+* LED panel light 60cm #101: 24 x 80.50 = 1932.00
+* Cable gland pack #102: 5 x 106.99 = 534.9S
+* Industrial hose 10m #103: 24 x 132.72 = 3185.28
+
+Tax: 569.56
+Amount due: 9682.59
+Terms: Net 60.
+Our VAT/EIN: GB-VAT-GB-812345678
+
+Regards,
+Accounts Team, Thornfield Electrical Ltd
+All amounts in GBP.

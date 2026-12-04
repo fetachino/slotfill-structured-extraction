@@ -1,0 +1,15 @@
+Thornfield Electrical Ltd - Invoice INV-8608-109
+Date 06 June 2024
+Ref PO-2024-68790
+- Pressure gauge 0-10bar #100 x24 @ 100.40 = 2409.60
+- Hydraulic fitting #101 x0.5 @ 163.79 = 81.89
+- Hex bolts M8 (box of 100) #102 x2 @ 98.24 = 196.48
+- Diagnostic tool kit #103 x3 @ 130.68 = 392.04
+- Safety gloves (pair) #104 x4 @ 16.20 = 64.80
+- Steel conduit 2m #105 x5 @ 242.05 = 1210.25
+Subtotal 4355.06
+Tax 348.40
+Total due 4703.46
+Terms Net 60
+Tax ID GB-VAT-GB-812345678
+All amounts in EUR.

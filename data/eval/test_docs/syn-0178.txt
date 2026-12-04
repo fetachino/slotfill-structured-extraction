@@ -1,0 +1,22 @@
+From: billing@northwind.example.com
+Subject: Invoice INV-8252-178
+
+Hello,
+Please find our invoice INV-8252-178 dated 26.03.2024 for services and parts.
+Payment is due by 26.03.2024.
+
+* Gear motor 250W #100: 1 x GBP 92.31 = GBP 92.31
+* Control valve 1/2in #101: 6 x GBP 191.07 = GBP 1,146.42
+* Diagnostic tool kit #102: 1 x GBP 175.54 = GBP 175.54
+* Precision shaft 20mm #103: 3 x GBP 164.85 = GBP 494.55
+* Safety gloves (pair) #104: 12 x GBP 184.78 = GBP 2,217.36
+* Safety gloves (pair) #105: 1 x GBP 158.20 = GBP 158.20
+
+Subtotal: GBP 4,284.38
+Tax: GBP 342.75
+Amount due: GBP 4,627.13
+Terms: Net 15.
+Our VAT/EIN: US-EIN-04-2109845
+
+Regards,
+Accounts Team, Northwind Components
