@@ -89,6 +89,8 @@ Commands:
   bench         Latency/throughput benchmark
                 --input <dir> --model <url> --model-id <id> [--docs N]
   dataset-check Validate a dataset JSONL file and print a manifest summary
+  prompt        Print the chat messages sent for a document (training parity)
+                --input <file>
   validate      Parse an existing record file and print its status
 )";
 }
@@ -335,6 +337,23 @@ int cmdDatasetCheck(const Args& args) {
   return 0;
 }
 
+// Prints the chat messages the pipeline would send for a document as JSON.
+// Used by the prompt-parity test to keep training and inference identical.
+int cmdPrompt(const Args& args) {
+  std::string input = args.options.count("input") ? args.options.at("input") : "";
+  if (input.empty()) {
+    std::cerr << "error: --input is required\n";
+    return 2;
+  }
+  Document doc = loadDocumentFile(input);
+  NormalizedDocument nd = normalize(doc);
+  auto msgs = ExtractionPipeline::buildMessages(invoiceSchema(), nd.text, 0);
+  json out = json::array();
+  for (const auto& m : msgs) out.push_back({{"role", m.role}, {"content", m.content}});
+  std::cout << out.dump() << "\n";
+  return 0;
+}
+
 int cmdValidate(const Args& args) {
   std::string input = args.options.count("input") ? args.options.at("input") : "";
   if (input.empty()) {
@@ -370,6 +389,7 @@ int main(int argc, char** argv) {
     if (args.command == "evaluate") return cmdEvaluate(args);
     if (args.command == "bench") return cmdBench(args);
     if (args.command == "dataset-check") return cmdDatasetCheck(args);
+    if (args.command == "prompt") return cmdPrompt(args);
     if (args.command == "validate") return cmdValidate(args);
     std::cerr << "unknown command: " << args.command << "\n";
     printUsage();
