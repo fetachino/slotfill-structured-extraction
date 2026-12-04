@@ -1,0 +1,16 @@
+{
+  "dataset": "slotfill-synthetic-invoices",
+  "version": "v1",
+  "generator_version": "1.0.0",
+  "seed": 20260207,
+  "count": 260,
+  "splits": {
+    "train": 182,
+    "val": 26,
+    "test": 52
+  },
+  "uncertain_documents": 45,
+  "all_synthetic": true,
+  "documents_sha256": "36bb2af0fb83ea019174e26a55f891e02fe7de5d7cdd015fbe9d0b224a53c100",
+  "license_note": "All documents are synthetically generated; vendor names, tax IDs, addresses and amounts are invented. No personal or confidential invoice data is included."
+}
