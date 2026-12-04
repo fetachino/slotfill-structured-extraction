@@ -27,3 +27,4 @@ third_party/
 # Local runs (preserved under eval/ intentionally; raw scratch is not)
 scratch/
 .DS_Store
+deps_cache/
