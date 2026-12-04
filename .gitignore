@@ -28,3 +28,5 @@ third_party/
 scratch/
 .DS_Store
 deps_cache/
+demo/build/
+demo/frames/
