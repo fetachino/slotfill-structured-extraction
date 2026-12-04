@@ -1,0 +1,11 @@
+# Training-side dependencies only. The C++ application does not need these.
+# Versions are pins chosen for CUDA 12.x GPUs; adjust for your environment.
+torch>=2.4,<3
+transformers>=4.46,<5
+peft>=0.13,<1
+trl>=0.11,<1
+accelerate>=1.0,<2
+datasets>=3.0,<4
+sentencepiece>=0.2
+gguf>=0.10
+pyyaml>=6.0

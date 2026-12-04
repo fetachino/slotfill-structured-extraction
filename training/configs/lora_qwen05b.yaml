@@ -1,0 +1,47 @@
+# Slotfill LoRA training configuration.
+# Single source of truth for the adaptation run; train_lora.py and
+# export_gguf.py both read this file and the run record captures its hash.
+base_model: Qwen/Qwen2.5-0.5B-Instruct
+dataset_dir: data/sft/v1
+train_split: train
+val_split: val
+
+# Parameter-efficient adaptation: LoRA on all attention and MLP projections.
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+
+training:
+  seed: 20260207
+  epochs: 4
+  learning_rate: 2.0e-4
+  lr_scheduler: cosine
+  warmup_ratio: 0.05
+  per_device_train_batch_size: 4
+  gradient_accumulation_steps: 4
+  bf16: true
+  optim: adamw_torch
+  logging_steps: 5
+  save_strategy: epoch
+  eval_strategy: epoch
+  max_length: 2048
+
+output:
+  adapter_dir: models/lora-qwen05b-invoice-v1
+  merged_dir: models/merged-qwen05b-invoice-v1
+  gguf_dir: models/gguf
+  run_record: models/lora-qwen05b-invoice-v1/training_run.json
+
+hardware_note: >
+  Measured on a single NVIDIA GeForce RTX 4080 (16 GB). A 0.5B-parameter base
+  model with LoRA (rank 16) fits comfortably in bf16; no quantized training
+  (QLoRA) is needed at this scale, so the run uses plain bf16 LoRA.
