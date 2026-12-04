@@ -183,6 +183,11 @@ std::optional<std::string> parseDateToIso(const std::string& raw) {
 std::vector<std::string> dateForms(const std::string& iso) {
   std::vector<std::string> forms;
   if (iso.size() != 10) return forms;
+  // Guard against non-numeric input reaching std::stoi (the caller may pass
+  // an unparseable raw value when no ISO form could be derived).
+  for (size_t idx : {0, 1, 2, 3, 5, 6, 8, 9}) {
+    if (!std::isdigit((unsigned char)iso[idx])) return forms;
+  }
   int y = std::stoi(iso.substr(0, 4));
   int m = std::stoi(iso.substr(5, 2));
   int d = std::stoi(iso.substr(8, 2));

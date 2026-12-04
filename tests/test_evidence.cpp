@@ -65,3 +65,12 @@ TEST_CASE("evidence survives normalization offsets") {
   CHECK(ev.span.originalStart >= 0);
   CHECK(ev.span.line >= 1);
 }
+
+TEST_CASE("non-numeric 10-char date strings never throw in evidence") {
+  NormalizedDocument n = doc();
+  // Regression: dateForms used to std::stoi non-numeric 10-char values.
+  FieldEvidence ev = locateDate(n, "issue_date", "N/A/2024/5");
+  CHECK_FALSE(ev.found);
+  FieldEvidence ev2 = locateDate(n, "issue_date", "not-a-date");
+  CHECK_FALSE(ev2.found);
+}

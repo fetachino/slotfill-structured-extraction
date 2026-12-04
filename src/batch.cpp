@@ -69,7 +69,20 @@ BatchResult runBatch(const std::vector<std::string>& files, ExtractionPipeline& 
       continue;
     }
     NormalizedDocument nd = normalize(doc);
-    nlohmann::json rec = pipeline.extract(nd);
+    nlohmann::json rec;
+    try {
+      rec = pipeline.extract(nd);
+    } catch (const std::exception& e) {
+      // A pipeline-internal error must degrade to an explicit abstained
+      // record, never crash the batch or fabricate a value.
+      rec = {{"doc_id", doc.id},
+             {"status", "abstained"},
+             {"issues", nlohmann::json::array({nlohmann::json{
+                 {"field", ""}, {"code", "INTERNAL_ERROR"},
+                 {"severity", "error"},
+                 {"message", std::string("extraction failed: ") + e.what()}}})},
+             {"missing", nlohmann::json::array()}};
+    }
     nlohmann::json raw = {{"doc_id", doc.id},
                           {"normalized_text", nd.text},
                           {"normalization_rules", nd.appliedRules}};
